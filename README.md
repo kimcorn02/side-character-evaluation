@@ -3,9 +3,9 @@
 
 # 🎭 Evaluating Side Characters in Context through Pairwise Source-Narrative Matching
 
-**Author Name · Author Name**
+**Jiwon Kim · Yun-Gyung Cheong**
 
-<a href="./paper/paper.pdf">
+<a href="./paper/EvalSide.pdf">
   <img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper">
 </a>
 <a href="https://huggingface.co/Kimcorn02/Llama-3.1-Side-Character">

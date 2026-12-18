@@ -3,7 +3,6 @@
 
 # 🎭 Evaluating Side Characters in Context through Pairwise Source-Narrative Matching
 
-**Jiwon Kim · Yun-Gyung Cheong**
 
 <a href="./paper/EvalSide.pdf">
   <img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper">
